@@ -6,6 +6,8 @@
 
 **Fast, single-binary CLI security auditor for Model Context Protocol (MCP) server configurations, AI agent rule files, and local workspace secrets.**
 
+**Website and paper:** https://nirbhontop.github.io/mcp-guard/
+
 ---
 
 ## Overview
