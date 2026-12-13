@@ -1,0 +1,21 @@
+13th Gen Intel(R) Core(TM) i7-13650HX | 20 logical CPUs | win32 10.0.26300 | node v26.13.0 | runs=30 (+3 warmup)
+
+C:/Users/LEGION/AppData/Local/Temp/claude/s/331695400795/scratchpad/small
+  node (TypeScript original)   min    104.6 ms  median    126.5 ms  mean    124.6 ms  p95    150.6 ms
+  rust (this rewrite)          min     24.2 ms  median     30.2 ms  mean     32.0 ms  p95     43.2 ms
+  speedup (median/median): 4.19x   (min/min): 4.32x
+
+C:/Users/LEGION/AppData/Local/Temp/claude/s/331695400795/scratchpad/medium
+  node (TypeScript original)   min    618.7 ms  median    762.0 ms  mean    875.5 ms  p95   1651.9 ms
+  rust (this rewrite)          min     67.8 ms  median     81.9 ms  mean     93.5 ms  p95    145.3 ms
+  speedup (median/median): 9.31x   (min/min): 9.13x
+
+C:/Users/LEGION/AppData/Local/Temp/claude/s/331695400795/scratchpad/large
+  node (TypeScript original)   min   4498.6 ms  median   4805.7 ms  mean   4916.9 ms  p95   6002.7 ms
+  rust (this rewrite)          min    367.7 ms  median    387.8 ms  mean    421.7 ms  p95    556.6 ms
+  speedup (median/median): 12.39x   (min/min): 12.23x
+
+C:/Users/LEGION/Videos/mcp-guard-v2
+  node (TypeScript original)   min     83.5 ms  median     91.3 ms  mean     94.6 ms  p95    108.5 ms
+  rust (this rewrite)          min     15.9 ms  median     18.6 ms  mean     20.7 ms  p95     32.0 ms
+  speedup (median/median): 4.90x   (min/min): 5.25x
