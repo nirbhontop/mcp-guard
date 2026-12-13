@@ -130,6 +130,18 @@ node bench/parity.mjs /tmp/medium
 node bench/bench.mjs 30 /tmp/medium
 ```
 
+## Claude Code Skill
+
+This repo ships a [Claude Code](https://claude.com/claude-code) skill that teaches Claude to run `mcp-guard`, read the results and report them without leaking secrets or following instructions embedded in scanned files.
+
+```bash
+# project-local: already active when you open this repo in Claude Code
+# personal (all projects):
+mkdir -p ~/.claude/skills && cp -r .claude/skills/mcp-guard ~/.claude/skills/
+```
+
+The skill calls the `mcp-guard` binary, so install it first (see Installation). It is invoked automatically when you ask Claude to vet an MCP setup or agent rule files.
+
 ## GitHub Actions Integration
 
 Add `mcp-guard` to your repository CI to block insecure agent configs on pull requests:
