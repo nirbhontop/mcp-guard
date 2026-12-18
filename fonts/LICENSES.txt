@@ -1,0 +1,4 @@
+Bundled fonts, all licensed under the SIL Open Font License 1.1 (https://openfontlicense.org):
+  Barlow Condensed (Black)  - Jeremy Tribby
+  Manrope (variable)        - Mikhail Sharanda
+  IBM Plex Mono (Regular)   - IBM Corp.
